@@ -1,0 +1,123 @@
+[
+  {
+    "classNumber": 6,
+    "subject": "Science",
+    "subjectSlug": "science",
+    "bookTitle": "Science",
+    "bookCode": "fesc1",
+    "chapters": [
+      { "chapterNumber": 1, "title": "Food: Where Does It Come From?", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc101.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 2, "title": "Components of Food", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc102.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 3, "title": "Fibre to Fabric", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc103.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 4, "title": "Sorting Materials into Groups", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc104.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 5, "title": "Separation of Substances", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc105.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 6, "title": "Changes Around Us", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc106.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 7, "title": "Getting to Know Plants", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc107.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 8, "title": "Body Movements", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc108.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 9, "title": "The Living Organisms and Their Surroundings", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc109.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 10, "title": "Motion and Measurement of Distances", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc110.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 11, "title": "Light, Shadows and Reflections", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc111.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 12, "title": "Electricity and Circuits", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc112.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 13, "title": "Fun with Magnets", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc113.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 14, "title": "Water", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc114.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 15, "title": "Air Around Us", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc115.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 16, "title": "Garbage In, Garbage Out", "pdfUrl": "https://ncert.nic.in/textbook/pdf/fesc116.pdf", "mockPrice": 15, "verified": false }
+    ]
+  },
+  {
+    "classNumber": 6,
+    "subject": "Mathematics",
+    "subjectSlug": "mathematics",
+    "bookTitle": "Mathematics",
+    "bookCode": "femh1",
+    "chapters": [
+      { "chapterNumber": 1, "title": "Knowing Our Numbers", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh101.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 2, "title": "Whole Numbers", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh102.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 3, "title": "Playing with Numbers", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh103.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 4, "title": "Basic Geometrical Ideas", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh104.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 5, "title": "Understanding Elementary Shapes", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh105.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 6, "title": "Integers", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh106.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 7, "title": "Fractions", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh107.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 8, "title": "Decimals", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh108.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 9, "title": "Data Handling", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh109.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 10, "title": "Mensuration", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh110.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 11, "title": "Algebra", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh111.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 12, "title": "Ratio and Proportion", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh112.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 13, "title": "Symmetry", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh113.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 14, "title": "Practical Geometry", "pdfUrl": "https://ncert.nic.in/textbook/pdf/femh114.pdf", "mockPrice": 15, "verified": false }
+    ]
+  },
+  {
+    "classNumber": 8,
+    "subject": "Science",
+    "subjectSlug": "science",
+    "bookTitle": "Science",
+    "bookCode": "hesc1",
+    "chapters": [
+      { "chapterNumber": 1, "title": "Crop Production and Management", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc101.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 2, "title": "Microorganisms: Friend and Foe", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc102.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 3, "title": "Synthetic Fibres and Plastics", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc103.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 4, "title": "Materials: Metals and Non-Metals", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc104.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 5, "title": "Coal and Petroleum", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc105.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 6, "title": "Combustion and Flame", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc106.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 7, "title": "Conservation of Plants and Animals", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc107.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 8, "title": "Cell — Structure and Functions", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc108.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 9, "title": "Reproduction in Animals", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc109.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 10, "title": "Reaching the Age of Adolescence", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc110.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 11, "title": "Force and Pressure", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc111.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 12, "title": "Friction", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc112.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 13, "title": "Sound", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc113.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 14, "title": "Chemical Effects of Electric Current", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc114.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 15, "title": "Some Natural Phenomena", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc115.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 16, "title": "Light", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc116.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 17, "title": "Stars and the Solar System", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc117.pdf", "mockPrice": 15, "verified": false },
+      { "chapterNumber": 18, "title": "Pollution of Air and Water", "pdfUrl": "https://ncert.nic.in/textbook/pdf/hesc118.pdf", "mockPrice": 15, "verified": false }
+    ]
+  },
+  {
+    "classNumber": 9,
+    "subject": "Science",
+    "subjectSlug": "science",
+    "bookTitle": "Science",
+    "bookCode": "iesc1",
+    "chapters": [
+      { "chapterNumber": 1, "title": "Matter in Our Surroundings", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc101.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 2, "title": "Is Matter Around Us Pure", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc102.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 3, "title": "Atoms and Molecules", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc103.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 4, "title": "Structure of the Atom", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc104.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 5, "title": "The Fundamental Unit of Life", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc105.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 6, "title": "Tissues", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc106.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 7, "title": "Motion", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc107.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 8, "title": "Force and Laws of Motion", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc108.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 9, "title": "Gravitation", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc109.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 10, "title": "Work and Energy", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc110.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 11, "title": "Sound", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc111.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 12, "title": "Why Do We Fall Ill", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc112.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 13, "title": "Natural Resources", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc113.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 14, "title": "Improvement in Food Resources", "pdfUrl": "https://ncert.nic.in/textbook/pdf/iesc114.pdf", "mockPrice": 20, "verified": false }
+    ]
+  },
+  {
+    "classNumber": 10,
+    "subject": "Mathematics",
+    "subjectSlug": "mathematics",
+    "bookTitle": "Mathematics",
+    "bookCode": "jemh1",
+    "chapters": [
+      { "chapterNumber": 1, "title": "Real Numbers", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh101.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 2, "title": "Polynomials", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh102.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 3, "title": "Pair of Linear Equations in Two Variables", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh103.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 4, "title": "Quadratic Equations", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh104.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 5, "title": "Arithmetic Progressions", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh105.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 6, "title": "Triangles", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh106.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 7, "title": "Coordinate Geometry", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh107.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 8, "title": "Introduction to Trigonometry", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh108.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 9, "title": "Some Applications of Trigonometry", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh109.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 10, "title": "Circles", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh110.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 11, "title": "Areas Related to Circles", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh111.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 12, "title": "Surface Areas and Volumes", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh112.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 13, "title": "Statistics", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh113.pdf", "mockPrice": 20, "verified": false },
+      { "chapterNumber": 14, "title": "Probability", "pdfUrl": "https://ncert.nic.in/textbook/pdf/jemh114.pdf", "mockPrice": 20, "verified": false }
+    ]
+  }
+]
